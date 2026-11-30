@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f6f2">
+    <title>Ruang Studio — Peminjaman Alat</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="5125500034_My APK.css">
+</head>
+<body class="bg-body-tertiary">
+    <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+        <symbol id="i-aperture" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m14 3-4 7m11 1h-8m-7 9 4-7m-5-7 7 4m8 7-7-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M9 5.5V4h6v1.5M9 11h6m-6 4h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 11v5m0-8h.01" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+        <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2h7L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="13" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/></symbol>
+        <symbol id="i-light" viewBox="0 0 24 24"><path d="M9 18h6m-5 3h4m-2-19a7 7 0 0 0-4 12.75c.6.4 1 1 1 1.75h6c0-.75.4-1.35 1-1.75A7 7 0 0 0 12 2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M5.5 11.5a6.5 6.5 0 0 0 13 0M12 18v3m-3 0h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-bell" viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9m-8 12h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 3v4M8 3v4M3 10h18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+        <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    </svg>
+
+    <nav class="navbar bg-body border-bottom sticky-top d-none d-md-flex" aria-label="Navigasi utama">
+        <div class="container">
+            <span class="navbar-brand d-flex align-items-center gap-2 fw-semibold mb-0"><span class="brand-mark"><svg class="icon"><use href="#i-aperture"/></svg></span>ruang studio</span>
+            <ul class="nav nav-pills gap-1">
+                <li class="nav-item"><button class="nav-link nav-button" type="button" data-view="dashboard"><svg class="icon"><use href="#i-grid"/></svg> Ringkasan</button></li>
+                <li class="nav-item"><button class="nav-link nav-button" type="button" data-view="borrow"><svg class="icon"><use href="#i-plus"/></svg> Pinjam alat</button></li>
+                <li class="nav-item"><button class="nav-link nav-button" type="button" data-view="records"><svg class="icon"><use href="#i-clipboard"/></svg> Daftar peminjaman</button></li>
+                <li class="nav-item"><button class="nav-link nav-button" type="button" data-view="about"><svg class="icon"><use href="#i-info"/></svg> Tentang</button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container py-4">
+        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-3">
+            <nav aria-label="breadcrumb"><ol class="breadcrumb mb-0"><li class="breadcrumb-item">Studio</li><li class="breadcrumb-item active" aria-current="page" id="crumbCurrent">Ringkasan</li></ol></nav>
+            <span class="badge text-bg-light border fw-normal" id="todayDate"></span>
+        </div>
+
+        <section class="view active" id="view-dashboard" aria-labelledby="dashboardTitle">
+            <div class="mb-4">
+                <p class="text-success fw-semibold small text-uppercase mb-1">Selamat datang di ruang kreatif</p>
+                <h1 class="display-6 fw-bold" id="dashboardTitle">Cerita hebat dimulai<br>di balik lensa.</h1>
+                <p class="text-body-secondary mb-0">Pinjam perlengkapan studio dan wujudkan ide kreatifmu.</p>
+            </div>
+            <article class="card text-bg-success border-0 overflow-hidden mb-4">
+                <div class="row g-0">
+                    <div class="col-md-7 p-4 p-md-5 d-flex flex-column justify-content-center">
+                        <p class="small text-uppercase opacity-75 mb-2">Ruang untuk berkarya</p>
+                        <h2 class="h3">Semua alat yang kamu butuhkan, siap dipakai.</h2>
+                        <p class="opacity-75">Jelajahi koleksi studio, ajukan peminjaman, lalu mulai produksi karya berikutnya.</p>
+                        <div><button class="btn btn-light" type="button" data-go="borrow">Ajukan peminjaman <svg class="icon"><use href="#i-plus"/></svg></button></div>
+                    </div>
+                    <div class="col-md-5"><img class="hero-photo w-100 h-100 object-fit-cover" src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Kamera dan perlengkapan produksi di studio" onerror="this.style.display='none'"></div>
+                </div>
+            </article>
+
+            <div class="row g-3 mb-4" aria-label="Statistik peminjaman">
+                <div class="col-12 col-sm-4"><article class="card h-100"><div class="card-body"><div class="d-flex justify-content-between text-body-secondary small"><span>Menunggu ditinjau</span><svg class="icon"><use href="#i-camera"/></svg></div><strong class="stat-value fs-2 d-block mt-2" id="activeCount">0<small>pengajuan</small></strong></div></article></div>
+                <div class="col-12 col-sm-4"><article class="card h-100"><div class="card-body"><div class="d-flex justify-content-between text-body-secondary small"><span>Pengajuan bulan ini</span><svg class="icon"><use href="#i-calendar"/></svg></div><strong class="stat-value fs-2 d-block mt-2" id="monthCount">0<small>pengajuan</small></strong></div></article></div>
+                <div class="col-12 col-sm-4"><article class="card h-100"><div class="card-body"><div class="d-flex justify-content-between text-body-secondary small"><span>Siap dipinjam</span><svg class="icon"><use href="#i-check"/></svg></div><strong class="stat-value fs-2 d-block mt-2" id="readyCount">12<small>peralatan</small></strong></div></article></div>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-baseline flex-wrap gap-1 mb-3"><h2 class="h5 mb-0">Ketersediaan alat</h2><span class="small text-body-secondary">Klik Pinjam pada alat yang tersedia</span></div>
+            <div class="row row-cols-2 row-cols-md-3 row-cols-xl-5 g-3 mb-4" id="catalogGrid"></div>
+
+            <div class="d-flex justify-content-between align-items-center mb-3"><h2 class="h5 mb-0">Peminjaman terbaru</h2><button class="btn btn-link btn-sm text-success fw-semibold" type="button" data-go="records">Lihat semua →</button></div>
+            <div class="card"><div class="table-responsive"><table class="table table-hover align-middle mb-0"><thead class="table-light"><tr><th>Peminjam</th><th>Peralatan</th><th>Tanggal</th><th>Status</th></tr></thead><tbody id="recentRows"></tbody></table></div></div>
+        </section>
+
+        <section class="view" id="view-borrow" aria-labelledby="borrowTitle">
+            <div class="mb-4">
+                <p class="text-success fw-semibold small text-uppercase mb-1">Formulir peminjaman</p>
+                <h1 class="display-6 fw-bold" id="borrowTitle">Mulai petualangan<br>kreatifmu.</h1>
+                <p class="text-body-secondary mb-0">Isi data berikut untuk meminjam peralatan studio.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <form class="card" id="borrowForm" novalidate>
+                        <div class="card-body p-4">
+                            <h2 class="h5">Detail peminjaman</h2><p class="text-body-secondary">Pastikan data yang kamu masukkan sudah benar.</p>
+                            <div class="row g-3">
+                                <div class="col-md-6"><label class="form-label" for="namaLengkap">Nama lengkap</label><input class="form-control" id="namaLengkap" name="nama" type="text" autocomplete="name" placeholder="Contoh: Naya Putri"><div class="invalid-feedback" id="errNama">Nama lengkap perlu diisi.</div></div>
+                                <div class="col-md-6"><label class="form-label" for="idIdentitas">NIM / NRP</label><input class="form-control" id="idIdentitas" name="nim" type="text" inputmode="numeric" autocomplete="off" placeholder="Contoh: 5125000080" maxlength="16"><div class="invalid-feedback" id="errId">Masukkan minimal 10 angka.</div></div>
+                                <div class="col-12"><label class="form-label" for="jenisAlat">Pilih peralatan</label><select class="form-select" id="jenisAlat" name="alat"><option value="">Pilih alat yang ingin dipinjam</option><option>Kamera Sony A6400</option><option>Set Lampu Studio Godox</option><option>Mikrofon Clip-on Wireless</option><option>Lensa Nikon AF-S 50mm f/1.8G</option><option>Background foto</option></select><div class="invalid-feedback" id="errAlat">Silakan pilih peralatan terlebih dahulu.</div></div>
+                                <div class="col-md-6"><label class="form-label" for="tanggalPinjam">Tanggal pinjam</label><input class="form-control" id="tanggalPinjam" name="tanggal" type="date"><div class="invalid-feedback" id="errTanggal">Pilih tanggal hari ini atau setelahnya.</div></div>
+                                <div class="col-md-6"><label class="form-label" for="durasi">Lama peminjaman</label><select class="form-select" id="durasi" name="durasi"><option value="1 hari">1 hari</option><option value="2 hari">2 hari</option><option value="3 hari">3 hari</option><option value="1 minggu">1 minggu</option></select></div>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-4"><span class="small text-body-secondary">* Pengajuan akan ditinjau oleh pengelola studio.</span><button class="btn btn-success" id="btnSubmit" type="submit">Kirim pengajuan <svg class="icon"><use href="#i-plus"/></svg></button></div>
+                            <div class="progress mt-3" id="feedbackProgress" aria-hidden="true" style="height:4px"><div class="progress-bar bg-success" id="progressBar" style="width:0"></div></div>
+                        </div>
+                    </form>
+                </div>
+                <aside class="col-lg-4">
+                    <div class="card"><div class="card-body pb-2"><h2 class="h5">Sebelum mengajukan</h2><p class="text-body-secondary mb-0">Beberapa hal yang perlu kamu siapkan supaya prosesnya lancar.</p></div>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex gap-3 text-success"><svg class="icon"><use href="#i-check"/></svg><div class="text-body"><strong class="d-block">Siapkan identitas</strong><span class="small text-body-secondary">Gunakan NIM/NRP aktif minimal 10 digit.</span></div></li>
+                            <li class="list-group-item d-flex gap-3 text-success"><svg class="icon"><use href="#i-clock"/></svg><div class="text-body"><strong class="d-block">Ajukan lebih awal</strong><span class="small text-body-secondary">Pengajuan ditinjau pada hari kerja.</span></div></li>
+                            <li class="list-group-item d-flex gap-3 text-success"><svg class="icon"><use href="#i-camera"/></svg><div class="text-body"><strong class="d-block">Jaga peralatan</strong><span class="small text-body-secondary">Kembalikan alat dalam kondisi baik.</span></div></li>
+                        </ul>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="view" id="view-records" aria-labelledby="recordsTitle">
+            <div class="d-flex justify-content-between align-items-end flex-wrap gap-3 mb-4">
+                <div><p class="text-success fw-semibold small text-uppercase mb-1">Riwayat studio</p><h1 class="display-6 fw-bold mb-1" id="recordsTitle">Daftar peminjaman.</h1><p class="text-body-secondary mb-0">Pantau pengajuan yang sudah dibuat dari perangkat ini.</p></div>
+                <button class="btn btn-success" type="button" data-go="borrow"><svg class="icon"><use href="#i-plus"/></svg> Pinjam alat</button>
+            </div>
+            <h2 class="h5 mb-3">Semua pengajuan</h2>
+            <div class="card"><div class="table-responsive"><table class="table table-hover align-middle mb-0"><thead class="table-light"><tr><th>Peminjam</th><th>NIM / NRP</th><th>Peralatan</th><th>Tanggal</th><th>Durasi</th><th>Status</th><th>Aksi</th></tr></thead><tbody id="allRows"></tbody></table></div></div>
+        </section>
+
+        <section class="view" id="view-about" aria-labelledby="aboutTitle">
+            <div class="mb-4"><p class="text-success fw-semibold small text-uppercase mb-1">Kenalan dengan kami</p><h1 class="display-6 fw-bold" id="aboutTitle">Tentang Ruang Studio.</h1><p class="text-body-secondary mb-0">Ruang kecil untuk ide-ide besar dan karya yang berarti.</p></div>
+            <div class="p-4 p-md-5 mb-4 rounded-3 text-bg-success"><h2 class="h3">Belajar. Berkarya. Berbagi cerita.</h2><p class="mb-0 opacity-75">Ruang Studio adalah layanan peminjaman alat untuk mendukung kegiatan belajar dan produksi konten kreatif mahasiswa. Kami percaya akses ke alat yang tepat bisa membantu setiap ide tumbuh jadi karya nyata.</p></div>
+            <div class="row row-cols-1 row-cols-md-2 g-3">
+                <div class="col"><article class="card h-100"><div class="card-body"><span class="text-success fs-4"><svg class="icon"><use href="#i-aperture"/></svg></span><h2 class="h5 mt-2">Perlengkapan terkurasi</h2><p class="text-body-secondary mb-0">Kamera, pencahayaan, audio, dan aksesori untuk mendukung proses produksi dari awal sampai akhir.</p></div></article></div>
+                <div class="col"><article class="card h-100"><div class="card-body"><span class="text-success fs-4"><svg class="icon"><use href="#i-clock"/></svg></span><h2 class="h5 mt-2">Jam operasional</h2><p class="text-body-secondary mb-0">Senin–Jumat, pukul 08.00–16.00 WIB. Pengajuan di luar jam operasional ditinjau pada hari kerja berikutnya.</p></div></article></div>
+                <div class="col"><article class="card h-100"><div class="card-body"><span class="text-success fs-4"><svg class="icon"><use href="#i-info"/></svg></span><h2 class="h5 mt-2">Tentang pembuat</h2><p class="text-body-secondary mb-0">Prototipe aplikasi layanan peminjaman alat studio, dibuat sebagai pengembangan tugas antarmuka web interaktif.</p></div></article></div>
+                <div class="col"><article class="card h-100"><div class="card-body"><span class="text-success fs-4"><svg class="icon"><use href="#i-check"/></svg></span><h2 class="h5 mt-2">Komitmen bersama</h2><p class="text-body-secondary mb-0">Gunakan alat dengan bertanggung jawab, ikuti panduan, dan kembalikan tepat waktu agar semua bisa berkarya.</p></div></article></div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="navbar mobile-nav fixed-bottom bg-body border-top d-md-none p-0" aria-label="Navigasi bawah">
+        <ul class="nav nav-justified w-100">
+            <li class="nav-item"><button class="nav-link nav-button d-flex flex-column align-items-center gap-1 py-2" type="button" data-view="dashboard"><svg class="icon"><use href="#i-grid"/></svg>Ringkasan</button></li>
+            <li class="nav-item"><button class="nav-link nav-button d-flex flex-column align-items-center gap-1 py-2" type="button" data-view="borrow"><svg class="icon"><use href="#i-plus"/></svg>Pinjam alat</button></li>
+            <li class="nav-item"><button class="nav-link nav-button d-flex flex-column align-items-center gap-1 py-2" type="button" data-view="records"><svg class="icon"><use href="#i-clipboard"/></svg>Daftar pinjaman</button></li>
+            <li class="nav-item"><button class="nav-link nav-button d-flex flex-column align-items-center gap-1 py-2" type="button" data-view="about"><svg class="icon"><use href="#i-info"/></svg>Tentang</button></li>
+        </ul>
+    </nav>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3 toast-offset">
+        <div class="toast text-bg-success" id="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body" id="toastBody"></div></div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <script>
+        window.DEMO_KIT = {
+            kunciStorage: ["ruangStudioLoans:v1"],
+            isiContoh() {
+                const dataContoh = [
+                    { nama: "Naya Putri", nim: "5125500016", alat: "Kamera Sony A6400", tanggal: "2026-12-01", durasi: "2 hari", status: "Menunggu", created: "2026-12-01T08:10:00.000Z" },
+                    { nama: "Dimas Pratama", nim: "5125500022", alat: "Set Lampu Studio Godox", tanggal: "2026-12-02", durasi: "1 hari", status: "Menunggu", created: "2026-12-01T08:05:00.000Z" },
+                    { nama: "Aulia Rahma", nim: "5125500031", alat: "Mikrofon Clip-on Wireless", tanggal: "2026-11-30", durasi: "3 hari", status: "Selesai", created: "2026-11-30T09:20:00.000Z" },
+                    { nama: "Raka Aditya", nim: "5125500044", alat: "Lensa Nikon AF-S 50mm f/1.8G", tanggal: "2026-12-03", durasi: "1 minggu", status: "Menunggu", created: "2026-12-01T07:55:00.000Z" }
+                ];
+                localStorage.setItem("ruangStudioLoans:v1", JSON.stringify(dataContoh));
+            }
+        };
+    </script>
+    <script src="demo-kit.js"></script>
+    <script src="src/state.js"></script>
+    <script src="src/view.js"></script>
+    <script src="src/main.js"></script>
+</body>
+</html>

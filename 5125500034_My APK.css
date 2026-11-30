@@ -1,0 +1,29 @@
+/* Tema Ruang Studio di atas Bootstrap 5.3.3: hanya penyesuaian warna dan beberapa pembantu kecil. */
+:root {
+    --bs-success: #245c49;
+    --bs-success-rgb: 36, 92, 73;
+    --bs-tertiary-bg: #f5f6f2;
+    --bs-body-font-family: Inter, "Segoe UI", system-ui, Arial, sans-serif;
+}
+.btn-success { --bs-btn-bg: #245c49; --bs-btn-border-color: #245c49; --bs-btn-hover-bg: #194535; --bs-btn-hover-border-color: #194535; --bs-btn-active-bg: #194535; --bs-btn-active-border-color: #194535; --bs-btn-disabled-bg: #245c49; --bs-btn-disabled-border-color: #245c49; }
+.btn-outline-success { --bs-btn-color: #245c49; --bs-btn-border-color: #245c49; --bs-btn-hover-bg: #245c49; --bs-btn-hover-border-color: #245c49; --bs-btn-active-bg: #194535; --bs-btn-active-border-color: #194535; --bs-btn-disabled-color: #245c49; --bs-btn-disabled-border-color: #245c49; }
+.form-control:focus, .form-select:focus { border-color: #245c49; box-shadow: 0 0 0 .25rem rgba(36, 92, 73, .2); }
+
+.view { display: none; }
+.view.active { display: block; }
+.icon { width: 1.1em; height: 1.1em; flex: none; vertical-align: -.15em; }
+.brand-mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 10px; color: #fff; background: #245c49; }
+.nav-pills .nav-link { color: var(--bs-body-color); }
+.nav-pills .nav-link[aria-current="page"] { color: #fff; background: #245c49; }
+.mobile-nav .nav-link { font-size: .7rem; color: var(--bs-secondary-color); }
+.mobile-nav .nav-link[aria-current="page"] { color: #245c49; font-weight: 600; }
+.stat-value small { margin-left: .4rem; font-size: .45em; font-weight: 400; color: var(--bs-secondary-color); }
+.hero-photo { min-height: 180px; opacity: .85; }
+.progress-bar { transition: none; }
+@media (max-width: 767.98px) {
+    main { padding-bottom: 5rem; }
+    .toast-offset { margin-bottom: 4rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+    * { scroll-behavior: auto !important; }
+}

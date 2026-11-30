@@ -1,0 +1,14 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Open 5125500034_My APK.html",
+            "file": "c:\\Users\\LENOVO\\Documents\\Kuliah\\KELAS 2 SEM 3\\Pemprograman visual\\Kumpulan Tugas\\pvv-finall-project-akhir-5125500034\\5125500034_My APK.html"
+        }
+    ]
+}
